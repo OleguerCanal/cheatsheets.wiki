@@ -6,7 +6,7 @@
 > sudo pip install virtualenvwrapper
 
 2.
->open ~/.bashrc
+>sudo atom ~/.bashrc
 
 3. Copy these 3 lines in thefile you just opened:
 >export WORKON_HOME=$HOME/.virtualenvs
