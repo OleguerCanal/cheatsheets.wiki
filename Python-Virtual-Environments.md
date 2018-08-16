@@ -51,8 +51,7 @@
 > cpvirtualenv
 
 * Remove environment:
-> deactivate
-> rmvirtualenv env2
+> deactivate; rmvirtualenv env2
 
 * Quit environment (to system-installed version)
 > deactivate
