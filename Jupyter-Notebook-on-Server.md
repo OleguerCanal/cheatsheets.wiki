@@ -15,6 +15,6 @@
 > jupyter notebook --no-browser --port=9500 
 
 2. You will get something like:
-> localhost:9500/<huge string of random characters that work as security>
+> localhost:9500/<huge_string>
 
 Copy that to your computer’s browser, replace the port with 8000.
