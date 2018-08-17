@@ -16,4 +16,5 @@
 
 2. You will get something like:
 > localhost:9500/<huge string of random characters that work as security>
+
 Copy that to your computer’s browser, replace the port with 8000.
