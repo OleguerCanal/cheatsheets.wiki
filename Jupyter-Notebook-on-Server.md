@@ -5,7 +5,7 @@
 > ssh -i "</path/to/server_file.pem>" -L 8000:localhost:9500 ec2-user@ec2-public-ip
 
 1. Install Jupyter
-> pip3 install jupyter
+> pip install jupyter
 
 # Usage
 0. SSH into your server using specific port:
