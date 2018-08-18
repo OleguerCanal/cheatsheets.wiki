@@ -10,3 +10,8 @@
 6. Create new key pair and download .pem file
 
 
+# On you machine:
+> chmod 400 /path/my-key-pair.pem
+
+> 
+
