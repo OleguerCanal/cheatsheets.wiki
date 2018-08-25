@@ -15,7 +15,13 @@ Git display diffs:
 Git display tree:
 > git log --graph --pretty=oneline --abbrev-commit
 
-**stash**
+Git discard changes and return to previous commit:
+> git reset HEAD --hard
+
+IF git HEAD detached: create new branch and merge it
+> git checkout -b new_branch
+
+### stash
 Git stash changes: (Temporally save a copy of the state and go back to previous commit)
 > git stash save "Stash msg"
 
@@ -28,10 +34,3 @@ Get custom
 
 Get last
 > git stash pop
-
-Git discard changes and return to previous commit:
-> git reset HEAD --hard
-
-IF git HEAD detached: create new branch and merge it
-> git checkout -b new_branch
-
