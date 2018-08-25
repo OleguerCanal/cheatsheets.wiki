@@ -34,3 +34,6 @@ Get custom
 
 Get last
 > git stash pop
+
+Eliminate stashed items:
+> git stash drop stash@{<id_to_recover>}
