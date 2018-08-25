@@ -15,6 +15,20 @@ Git display diffs:
 Git display tree:
 > git log --graph --pretty=oneline --abbrev-commit
 
+**stash**
+Git stash changes: (Temporally save a copy of the state and go back to previous commit)
+> git stash save "Stash msg"
+
+Git recover stashed data:
+Get list
+> git stash list
+
+Get custom
+> git stash apply stash@{<id_to_recover>}
+
+Get last
+> git stash pop
+
 Git discard changes and return to previous commit:
 > git reset HEAD --hard
 
