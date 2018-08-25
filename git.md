@@ -9,6 +9,9 @@ Basic
 
 > git checkout branch_name
 
+Git display diffs:
+> git diff
+
 Git display tree:
 > git log --graph --pretty=oneline --abbrev-commit
 
