@@ -37,3 +37,5 @@ Get last
 
 Eliminate stashed items:
 > git stash drop stash@{<id_to_recover>}
+
+https://www.bolehvpn.net/shadowsocks-setup-guide-linux/
