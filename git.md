@@ -24,6 +24,8 @@ IF git HEAD detached: create new branch and merge it
 Add submodule:
 > git submodule add repo
 
+Update submodules:
+> git submodule update
 
 ### stash
 Git stash changes: (Temporally save a copy of the state and go back to previous commit)
