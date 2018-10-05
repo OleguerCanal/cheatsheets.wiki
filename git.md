@@ -1,5 +1,5 @@
 Basic
-> git clone repo
+> git clone --recursive repo
 
 > git status
 
@@ -20,6 +20,10 @@ Git discard changes and return to previous commit:
 
 IF git HEAD detached: create new branch and merge it
 > git checkout -b new_branch
+
+Add submodule:
+> git submodule add repo
+
 
 ### stash
 Git stash changes: (Temporally save a copy of the state and go back to previous commit)
