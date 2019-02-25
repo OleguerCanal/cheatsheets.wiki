@@ -15,6 +15,6 @@
 ## COPY FILES
 [Link](https://www.computerhope.com/unix/scp.htm) 
 
-`scp <user_name_1>@<public_ip_1>:/path <user_name_1>@<public_ip_1>:/path`
+`scp <user_name_1>@<public_ip_1>:/path <user_name_2>@<public_ip_2>:/path`
 - if you don't specify machine, current one is used
 - secure copy from 1 to 2
