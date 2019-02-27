@@ -25,7 +25,7 @@
 
 ### Skip existing files:
 `rsync -a --ignore-existing host_1:/path host_2:/path`
-
+- **Attention:** Path until the folder you wanna sync included! 
 
 ## KNOW YOUR ADDRESS:
 `ifconfig`
