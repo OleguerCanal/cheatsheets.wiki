@@ -21,6 +21,7 @@
 
 ### Update only new files:
 `rsync -au host_1:/path host_2:/path`
+- **Attention:** Path until the folder you wanna sync included! 
 
 ### Skip existing files:
 `rsync -a --ignore-existing host_1:/path host_2:/path`
