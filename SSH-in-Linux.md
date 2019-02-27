@@ -13,11 +13,18 @@
 `ssh <user_name>@<public_ip>`
 
 ## COPY FILES
-[Link](https://www.computerhope.com/unix/scp.htm) 
-
-`scp <user_name_1>@<public_ip_1>:/path <user_name_2>@<public_ip_2>:/path`
+### Overwrite destination:
+`scp host_1:/path host_2:/path`
+- where `host_i = <user_name_i>@<public_ip_i>`
 - if you don't specify machine, current one is used
 - secure copy from 1 to 2
+
+### Update only new files:
+`rsync -au host_1:/path host_2:/path`
+
+### Skip existing files:
+`rsync -a --ignore-existing host_1:/path host_2:/path`
+
 
 ## KNOW YOUR ADDRESS:
 `ifconfig`
