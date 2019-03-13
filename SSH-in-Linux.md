@@ -12,6 +12,16 @@
 ## CONNECT
 `ssh <user_name>@<public_ip>`
 
+## CONNECT WITHOUT PASSWORD
+- Generate key:
+
+`ssh-keygen -t rsa`
+Input name of the key with full path (ex: ~/.ssh/oleguer_qihao.pub)
+
+- Send key to host:
+
+`ssh-copy-id -i ~/.ssh/oleguer_qihao.pub user@host`
+
 ## COPY FILES
 ### Overwrite destination:
 `scp host_1:/path host_2:/path`
