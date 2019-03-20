@@ -1,4 +1,4 @@
-Basic
+## Basic
 > git clone --recursive repo
 
 > git status
@@ -27,7 +27,36 @@ Add submodule:
 Update submodules:
 > git submodule update
 
-### stash
+## Adding ssh keys
+0. If you don't have a ssh service installed [link](https://github.com/OleguerCanal/cheatsheets/wiki/SSH-in-Linux)
+
+1. Generate key:
+
+`ssh-keygen -t rsa -b 4096 -C "oleguer.canal@hotmail.com"`
+
+2. Enter a path like this one:
+
+`/home/xyz/.ssh/github`
+
+3. Enter unique passphrase for security
+
+4. Start ssh-agent at the background
+
+`eval "$(ssh-agent -s)"`
+
+5. Add new key to ssh agent:
+
+`/home/xyz/.ssh/github`
+
+6. Copy key
+
+`sudo apt-get install xclip`
+
+`xclip -sel clip < ~/.ssh/github.pub`
+
+7. Go to github -> profile -> Settings -> SSH and GPG keys -> New SSH Key: paste key
+
+## stash
 Git stash changes: (Temporally save a copy of the state and go back to previous commit)
 > git stash save "Stash msg"
 
