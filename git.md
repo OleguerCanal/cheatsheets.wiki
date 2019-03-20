@@ -56,6 +56,11 @@ Update submodules:
 
 7. Go to github -> profile -> Settings -> SSH and GPG keys -> New SSH Key: paste key
 
+8. Check that everything is ok:
+`ssh -T git@github.com`
+
+9. If after typing `yes` you see something like `Hi username! You've successfully authenticated, bla bla` you are good to go
+
 ## stash
 Git stash changes: (Temporally save a copy of the state and go back to previous commit)
 > git stash save "Stash msg"
