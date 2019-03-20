@@ -36,7 +36,7 @@ Update submodules:
 
 2. Enter a path like this one:
 
-`ssh-add ~/home/xyz/.ssh/github`
+`/home/xyz/.ssh/github`
 
 3. Enter unique passphrase for security
 
@@ -46,7 +46,7 @@ Update submodules:
 
 5. Add new key to ssh agent:
 
-`/home/xyz/.ssh/github`
+`ssh-add ~/home/xyz/.ssh/github`
 
 6. Copy key
 
