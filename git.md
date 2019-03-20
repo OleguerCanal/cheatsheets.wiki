@@ -36,7 +36,7 @@ Update submodules:
 
 2. Enter a path like this one:
 
-`/home/xyz/.ssh/github`
+`ssh-add ~/home/xyz/.ssh/github`
 
 3. Enter unique passphrase for security
 
