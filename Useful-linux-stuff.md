@@ -19,3 +19,10 @@ https://askubuntu.com/questions/639100/how-to-get-connection-to-both-wifi-as-wel
 Any command you run will be as root, and all new files created will have owner user and group to be ‘root’
 
 `exit`
+
+# Find files
+`find <where> -name <file-name>`
+
+Example:
+
+`sudo find / -name`
