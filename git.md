@@ -15,8 +15,8 @@ Git display diffs:
 Git display tree:
 > git log --graph --pretty=oneline --abbrev-commit
 
-Git discard changes and return to previous commit:
-> git reset HEAD --hard
+Discard last commit:
+> git reset --hard HEAD^
 
 IF git HEAD detached: create new branch and merge it
 > git checkout -b new_branch
