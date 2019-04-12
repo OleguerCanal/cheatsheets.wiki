@@ -9,6 +9,10 @@
 
 > git checkout branch_name
 
+Git merge accepting incoming changes
+
+> git merge --strategy-option theirs
+
 Git display diffs:
 > git diff
 
