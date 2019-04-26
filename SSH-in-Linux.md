@@ -10,7 +10,8 @@
 
 
 ## CONNECT
-`ssh <user_name>@<public_ip>`
+Within same network: `ssh <user>@<ip>`
+From external network: `ssh <user>@<ip> -p <port> -X`
 
 ## CONNECT WITHOUT PASSWORD
 - Generate key:
@@ -24,10 +25,17 @@ Input name of the key with full path (ex: ~/.ssh/oleguer_qihao.pub)
 
 ## COPY FILES
 ### Overwrite destination:
-`scp host_1:/path host_2:/path`
+__Within internal network:__
+`scp host_1:/path1 host_2:/path2`
 - where `host_i = <user_name_i>@<public_ip_i>`
+- Add `-r` if you want to recursevly copy a folder
 - if you don't specify machine, current one is used
 - secure copy from 1 to 2
+
+__From external network:__
+`scp -P <port_1> host_1:/path1 -P <port_2> host_2:/path2`
+`scp -P <port_1> host_1:/path1 host_2:/path2`
+
 
 ### Update only new files:
 `rsync -au host_1:/path host_2:/path`
