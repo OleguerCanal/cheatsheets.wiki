@@ -11,6 +11,7 @@
 
 ## CONNECT
 Within same network: `ssh <user>@<ip>`
+
 From external network: `ssh <user>@<ip> -p <port> -X`
 
 ## CONNECT WITHOUT PASSWORD
