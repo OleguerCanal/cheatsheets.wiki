@@ -50,6 +50,9 @@ __From external network:__
 `rsync -a --ignore-existing host_1:/path host_2:/path`
 - **Attention:** Path until the folder you wanna sync included! 
 
-## KNOW YOUR ADDRESS:
+## KNOW YOUR LOCAL ADDRESS:
 `ifconfig`
 - wlp4s0 -> inet addr
+
+## KNOW PUBLIC IP ADDRESS:
+https://ifconfig.co/ip
