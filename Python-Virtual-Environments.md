@@ -33,7 +33,7 @@
 [Link](https://virtualenvwrapper.readthedocs.io/en/latest/command_ref.html#command)
 
 * Create new environment:
-> mkvirtualenv env2
+> mkvirtualenv --python=python3 env2
 
 * Change environment:
 > workon env2
