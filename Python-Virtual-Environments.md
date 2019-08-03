@@ -3,7 +3,7 @@
 
 0. Make sure you are not in any virtual environment already:
 1.
-> sudo pip install virtualenvwrapper
+> sudo -H pip3 install virtualenv virtualenvwrapper
 
 2.
 >sudo atom ~/.bashrc
