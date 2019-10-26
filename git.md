@@ -40,7 +40,7 @@ Update submodules:
 
 2. Enter a path like this one:
 
-`~/.ssh/github`
+`/home/oleguer/.ssh/github`
 
 3. Enter unique passphrase for security
 
