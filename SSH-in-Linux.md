@@ -56,3 +56,8 @@ __From external network:__
 
 ## KNOW PUBLIC IP ADDRESS:
 https://ifconfig.co/ip
+
+## Tensorflow via ssh:
+`ssh -L 16006:127.0.0.1:6006 USER@IP -p PORT`
+
+Then run tensorboard on remote and go  http://127.0.0.1:16006 on your local machine
