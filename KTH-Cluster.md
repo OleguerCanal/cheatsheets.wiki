@@ -20,4 +20,8 @@ Rebash
 > ssh -o GSSAPIDelegateCredentials=yes -o GSSAPIKeyExchange=yes \
 >     -o GSSAPIAuthentication=yes oleguer@tegner.pdc.kth.se
 
+3. [OPTIONAL]: Add mpi compiler
+
+> module add i-compilers intelmpi
+
 # Job schedule:
