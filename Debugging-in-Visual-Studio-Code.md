@@ -10,6 +10,8 @@ When **building**:
 1. If using CMakeLists build in Debug mode by adding:
 `set(CMAKE_BUILD_TYPE Debug)`
 `set(CMAKE_BUILD_TYPE RelWithDebInfo)`
-2.If building using gcc, add `-g` flag.
+2. If building using gcc, add `-g` flag.
 3. Build the porject
 4. You can run the debugger in Visual Studio Code now :+1: 
+
+**REMEMBER TO COMPILE EVERY TIME!!!!!!!!!!!** 
