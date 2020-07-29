@@ -12,4 +12,11 @@ numbers = (1, 2, 3, 4)
 result = map(addition, numbers)
 ```
 
-## roll
+## np.roll
+
+Move by k positions a numpy array. Useful for computing differences.
+
+```python
+obj_next = np.roll(obj, 1, axis=0)
+diff_next = obj - obj_next
+```
