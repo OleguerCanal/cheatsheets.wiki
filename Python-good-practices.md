@@ -1,5 +1,13 @@
 The idea is to avoid explicit loops, they take too much space and cannot be parallelized.
 
+## list comprehension
+
+One-liner loop to populate a list
+
+```python
+data_folders = [folder[0] for folder in os.walk(datasets_path) if dataset_name in folder[0]]
+```
+
 ## map
 
 Apply a function to all elements of a list. (element-wise)
