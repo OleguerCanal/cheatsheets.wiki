@@ -44,7 +44,7 @@ __From external network:__
 ### Update only new files:
 `rsync -au host_1:/path host_2:/path`
 - **Attention:** Path until the folder you wanna sync included! 
-- **AUTHOR NOTE:** You do changes localy and remotely you have a BASH file that automatically syncs new files and runs the program -como te quedas?
+- You do changes locally and remotely you have a BASH file that automatically syncs new files and runs the program -como te quedas?
 
 ### Skip existing files:
 `rsync -a --ignore-existing host_1:/path host_2:/path`
