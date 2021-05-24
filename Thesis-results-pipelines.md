@@ -1,7 +1,7 @@
 ### Model
 1. SCP the model from shared memory to `projects/thesis_results/trained_models/`
 
-`scp_eas`
+`scp_easf`
 
 2. Check the file `analysis/analyse_model.py` to create either a `metrics summary` or `trajectory log`
 
