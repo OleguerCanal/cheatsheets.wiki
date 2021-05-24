@@ -9,6 +9,10 @@
 
 ### Logs
 
+1. Copy the tensorboard logs:
+
+`copylogsf`
+
 
 ### Pos reacher env
 
