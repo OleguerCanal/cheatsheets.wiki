@@ -18,6 +18,20 @@
 4. Reload startup file
 > source ~/.bashrc
 
+If there is an error like: 
+```BASH
+/usr/bin/python: No module named virtualenvwrapper
+virtualenvwrapper.sh: There was a problem running the initialization hooks.
+
+If Python could not import the module virtualenvwrapper.hook_loader,
+check that virtualenvwrapper has been installed for
+VIRTUALENVWRAPPER_PYTHON=/usr/bin/python and that PATH is
+set properly.
+```
+That probably means you are trying to use the wrong python, try setting this variable in the .bashrc and source it again
+
+> export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+
 # Testing
 
 0. Run:
